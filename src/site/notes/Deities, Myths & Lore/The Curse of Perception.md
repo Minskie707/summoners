@@ -26,7 +26,7 @@ Seris descended from her modest home, her simple dress swaying in the evening br
 
 “Yes, my love,” **REDACTED** replied, extending a small, elegant vial. “A gift for you to remember me by until I return. It is a perfume of poppies, crafted to capture the essence of our love.”
 
-Seris, her heart full of devotion, accepted the vial without question. As she returned to her home, **REDACTED** vanished into the night, resuming her true form under the shadow of the moon. By the time Kaelith returned from war, the curse had taken hold.
+Seris, her heart full of devotion, accepted the vial without question. As she returned to her home, **REDACTED** vanished into the night, resuming her true form under the shadow of the moons. By the time Kaelith returned from war, the curse had taken hold.
 
 No matter how he tried, Kaelith could no longer see Seris. When he looked at her directly, she vanished from his sight, becoming nothing more than a ghost in the corner of his vision. Her voice remained, hauntingly clear and always accurate to her location, but the dissonance between what he could hear and what he could not see began to wear on him. He searched desperately for a cure, consulting healers, priests, and even wizards, but none could undo the work of a vengeful goddess.
 

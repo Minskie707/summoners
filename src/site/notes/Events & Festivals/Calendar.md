@@ -3,12 +3,11 @@
 ---
 
 
-Here is the calendar for the summoning students of [[Nightvale/Nightvale Academy\|Nightvale Academy]]. This will be adjusted accordingly:
+The calendar of Palonia follows a standard Tendays structure. There are 12 months in total with most months having 30 days. After the events of The Night of Tau, the names of the Tendays were given in remembrance of those of importance who fell in the end. While records have been lost over the years which explained the importance of those names, the names themselves have stayed.
 
-### Nightal
+In the case of quotes some might be listed with a date or year along with a standard dating abbreviation. An example being this quote from Crystal History & General Information: 
 
-|          | Day                                                                  |                                                           |                                                  |     |     |     |     |     |     |                                                         |
-| -------- | -------------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------ | --- | --- | --- | --- | --- | --- | ------------------------------------------------------- |
-| **Week** | 1.<br>- Arrival of Procyon Students<br>- Headmistress' Announcements | 2.<br>- Meeting of the specialties<br>- Choosing Ceremony | 3.<br>- Specialty selection for Procyon students | 4.  | 5.  | 6.  | 7.  | 8.  | 9.  | 10.<br>- First day of mat training for Procyon students |
-|          | 11.                                                                  | 12.                                                       | 13.                                              | 14. | 15. | 16. | 17. | 18. | 19. | 20.                                                     |
-|          | 21.                                                                  | 22.                                                       | 23.                                              | 24. | 25. | 26. | 27. | 28. | 29. | 30.                                                     |
+_“The exterior of the crystal might seem fragile, however the energy within is explosive… so do be careful.” — Uril, Goddess of Magic and Memory, Year of Arcturus 217 ATNOT_  
+_Transcribed by Aster, God of Education and Knowledge_
+
+When looking to the abbreviation, ATNOT, it tells us this was *after The Night of Tau* but before the quotes with the abbreviation, ALTN, which stands for *after losing The Night* a rather dramatic account for the loss of the Goddess of the moon, Aella. People begun using the shorter abbreviation in remembrance of the Goddess they love despite the count of years remaining unwavering.

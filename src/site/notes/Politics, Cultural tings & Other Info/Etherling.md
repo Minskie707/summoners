@@ -3,7 +3,7 @@
 ---
 
 
-Etherlings are made through the ingestion of Ether by a creature. While highly uncommon for the abnormality to find its way into beasts it has happened on rare occasion, being classed as the most dangerous of the abnormalities for their unpredictability. The stages are as follows:
+Etherlings are made through the ingestion of Ether by a creature. While highly uncommon for the abnormality to find its way into beasts has happened on rare occasion, being classed as the most dangerous of the abnormalities for their unpredictability. The stages are as follows:
 
 - Stage One: Victims lose all appetite, experience nausea, and rapidly lose weight. The whites of their eyes begin to darken, tinged gray. A fever taking hold of their bodies and unpredictable spasms that leave victims in pain.
 

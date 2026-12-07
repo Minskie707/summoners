@@ -58,6 +58,8 @@
 ---
 ### Deities, Myths & Lore
 [[Deities, Myths & Lore/General Information\|General Information]]
+
+#### Deities
 [[Deities, Myths & Lore/Adone\|Adone]]
 [[Deities, Myths & Lore/Aella\|Aella]]
 [[Deities, Myths & Lore/Amros\|Amros]]
@@ -76,11 +78,14 @@
 [[Deities, Myths & Lore/Valentina\|Valentina]]
 [[Deities, Myths & Lore/Vearis\|Vearis]]
 [[Deities, Myths & Lore/Velo\|Velo]]
+
+#### Myths & Lore
 [[Deities, Myths & Lore/Relics\|Relics]]
+[[Deities, Myths & Lore/The Curse of Perception\|The Curse of Perception]]
+[[Deities, Myths & Lore/The Immortal Storm\|The Immortal Storm]]
+[[Deities, Myths & Lore/The Moirai\|The Moirai]]
 [[Deities, Myths & Lore/The Nightvale Curse\|The Nightvale Curse]]
 [[Deities, Myths & Lore/War of Faiths\|War of Faiths]]
-[[Deities, Myths & Lore/The Moirai\|The Moirai]]
-[[Deities, Myths & Lore/The Curse of Perception\|The Curse of Perception]]
 
 ---
 ### Events & Festivals
